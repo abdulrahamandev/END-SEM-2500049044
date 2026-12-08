@@ -1,0 +1,117 @@
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #dfe6e2;
+  color: #64736a;
+  font-size: 14px;
+}
+
+.logo {
+  color: #26734f;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.search {
+  margin: 32px 0 28px;
+  padding: 24px;
+  border-radius: 10px;
+  background: #eaf4ed;
+}
+
+.search .label {
+  color: #528068;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.search h1 {
+  margin: 10px 0;
+  color: #203b2e;
+  font-size: 30px;
+}
+
+.search h1 span {
+  color: #4a9a70;
+}
+
+.search p:last-child {
+  color: #66766d;
+}
+
+.results > h2 {
+  color: #283c32;
+  font-size: 21px;
+}
+
+.flight-card {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 0.8fr 1fr 0.7fr;
+  align-items: center;
+  gap: 16px;
+  margin: 12px 0;
+  padding: 20px;
+  border: 1px solid #dfe6e2;
+  border-radius: 8px;
+  background: white;
+}
+
+.airline h2 {
+  margin: 0 0 5px;
+  color: #2e5941;
+  font-size: 15px;
+}
+
+.airline p,
+.time span,
+.duration span,
+.price span {
+  color: #77837c;
+  font-size: 12px;
+}
+
+.time,
+.duration,
+.price {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.time strong,
+.price strong {
+  color: #263a30;
+  font-size: 15px;
+}
+
+.line {
+  color: #4a9a70 !important;
+}
+
+.note {
+  color: #77837c;
+  font-size: 13px;
+}
+
+@media (max-width: 650px) {
+  .page {
+    padding: 16px;
+  }
+
+  .search h1 {
+    font-size: 24px;
+  }
+
+  .flight-card {
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 12px;
+  }
+
+}
